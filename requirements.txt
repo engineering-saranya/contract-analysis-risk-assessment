@@ -1,0 +1,7 @@
+streamlit
+spacy
+nltk
+pymupdf
+python-docx
+langdetect
+fpdf
